@@ -148,6 +148,31 @@
       "name": "🔞色貓資源",
       "api": "https://caiji.semaozy.net/inc/apijson_vod.php/provide/vod",
       "detail": "https://semaozy1.com"
+    },
+    "bhziyuan.com": {
+      "name": "🔞百花資源站",
+      "api": "https://bhziyuan.com/api.php/provide/vod",
+      "detail": "https://bhziyuan.com"
+    },
+    "hsckzy888.com": {
+      "name": "🔞黃色倉庫資源",
+      "api": "https://hsckzy888.com/api.php/provide/vod",
+      "detail": "https://hsckzy888.com"
+    },
+    "api.vnzyz.com": {
+      "name": "🔞越南資源站",
+      "api": "https://api.vnzyz.com/api.php/provide/vod/",
+      "detail": "https://api.vnzyz.com"
+    },
+    "json.xingba222.com": {
+      "name": "🔞杏吧資源站",
+      "api": "https://json.xingba222.com/api.php/provide/vod",
+      "detail": "https://json.xingba222.com"
+    },
+    "fqzy.me": {
+      "name": "🔞番茄資源站",
+      "api": "https://fqzy.me/api.php/provide/vod/",
+      "detail": "https://fqzy.me"
     }
   }
 }
