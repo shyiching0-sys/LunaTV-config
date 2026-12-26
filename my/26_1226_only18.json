@@ -26,11 +26,6 @@
       "api": "https://www.jingpinx.com/api.php/provide/vod",
       "detail": "https://www.jingpinx.com"
     },
-    "www.xxibaozyw.com": {
-      "name": "🔞細胞網資源站",
-      "api": "https://www.xxibaozyw.com/api.php/provide/vod",
-      "detail": "https://www.xxibaozyw.com"
-    },
     "shayuapi.com": {
       "name": "🔞鯊魚資源站",
       "api": "https://shayuapi.com/api.php/provide/vod/",
@@ -76,11 +71,6 @@
       "api": "https://apilsbzy1.com/api.php/provide/vod/",
       "detail": "https://apilsbzy1.com"
     },
-    "www.xiangjiaozyw.com": {
-      "name": "🔞香蕉資源站",
-      "api": "https://www.xiangjiaozyw.com/api.php/provide/vod/",
-      "detail": "https://www.xiangjiaozyw.com"
-    },
     "91md.me": {
       "name": "🔞麻豆資源站",
       "api": "https://91md.me/api.php/provide/vod/",
@@ -100,11 +90,6 @@
       "name": "🔞滴滴資源站",
       "api": "https://api.ddapi.cc/api.php/provide/vod/",
       "detail": "https://api.ddapi.cc"
-    },
-    "api.souavzyw.net": {
-      "name": "🔞搜av資源站",
-      "api": "https://api.souavzyw.net/api.php/provide/vod",
-      "detail": "https://api.souavzyw.net"
     },
     "www.kxgav.com": {
       "name": "🔞白嫖資源站",
@@ -157,12 +142,6 @@
       "name": "🔞杏吧資源",
       "api": "https://xingba222.com/api.php/provide/vod",
       "detail": "https://xingba111.com"
-    },
-    "dadizy11.com": {
-      "_comment": "污染搜索結果",
-      "name": "🔞大地資源",
-      "api": "https://dadiapi.com/feifei",
-      "detail": "https://dadizy11.com"
     },
     "semaozy1.com": {
       "_comment": "無法搜索",
