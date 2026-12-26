@@ -198,22 +198,22 @@
       "name": "TV-非凡影視"
     },
     "jipinvip1.com": {
-      "name": "新極品資源站",
+      "name": "新极品资源站",
       "api": "https://jipinvip1.com/api.php/provide/vod/",
       "detail": "https://jipinvip1.com"
     },
     "360zy.com_2": {
-      "name": "360資源站",
+      "name": "360资源站",
       "api": "https://360zy.com/api.php/provide/vod/",
       "detail": "https://360zy.com"
     },
     "haohuazy.com": {
-      "name": "豪華資源站",
+      "name": "豪华资源站",
       "api": "https://haohuazy.com/api.php/provide/vod/",
       "detail": "https://haohuazy.com"
     },
     "tyyszyapi.com": {
-      "name": "天涯影視資源站",
+      "name": "天涯影视资源站",
       "api": "https://tyyszyapi.com/api.php/provide/vod/",
       "detail": "https://tyyszyapi.com"
     },
@@ -223,24 +223,49 @@
       "detail": "https://suonizy.net"
     },
     "huyazy.net": {
-      "name": "虎牙資源站",
+      "name": "虎牙资源站",
       "api": "https://huyazy.net/api.php/provide/vod/",
       "detail": "https://huyazy.net"
     },
     "subocj.com": {
-      "name": "速播資源站",
+      "name": "速播资源站",
       "api": "https://subocj.com/api.php/provide/vod/",
       "detail": "https://subocj.com"
     },
     "jyzyapi.com": {
-      "name": "金鷹資源站",
+      "name": "金鹰资源站",
       "api": "https://jyzyapi.com/provide/vod/",
       "detail": "https://jyzyapi.com"
     },
     "mtzy5.com": {
-      "name": "茅台資源站",
+      "name": "茅台资源站",
       "api": "https://mtzy5.com/api.php/provide/vod/",
       "detail": "https://mtzy5.com"
+    },
+    "bhziyuan.com": {
+      "name": "百花资源站",
+      "api": "https://bhziyuan.com/api.php/provide/vod",
+      "detail": "https://bhziyuan.com"
+    },
+    "hsckzy888.com": {
+      "name": "黄色仓库资源",
+      "api": "https://hsckzy888.com/api.php/provide/vod",
+      "detail": "https://hsckzy888.com"
+    },
+    "api.vnzyz.com": {
+      "name": "越南资源站",
+      "api": "https://api.vnzyz.com/api.php/provide/vod/",
+      "detail": "https://api.vnzyz.com"
+    },
+    "json.xingba222.com": {
+      "name": "杏吧资源站",
+      "api": "https://json.xingba222.com/api.php/provide/vod",
+      "detail": "https://json.xingba222.com"
+    },
+    "fqzy.me": {
+      "name": "番茄资源站",
+      "api": "https://fqzy.me/api.php/provide/vod/",
+      "detail": "https://fqzy.me"
     }
   }
 }
