@@ -2,177 +2,152 @@
   "cache_time": 7200,
   "api_site": {
     "naixxzy.com": {
-      "name": "🔞奶香香資源站",
+      "name": "🔞奶香香资源站",
       "api": "https://naixxzy.com/api.php/provide/vod/",
       "detail": "https://naixxzy.com"
     },
     "apilj.com": {
-      "name": "🔞辣椒資源站",
+      "name": "🔞辣椒资源站",
       "api": "https://apilj.com/api.php/provide/vod/",
       "detail": "https://apilj.com"
     },
     "jkunzyapi.com": {
-      "name": "🔞JKUN資源站",
+      "name": "🔞JKUN资源站",
       "api": "https://jkunzyapi.com/api.php/provide/vod",
       "detail": "https://jkunzyapi.com"
     },
     "apidanaizi.com": {
-      "name": "🔞大X子資源站",
+      "name": "🔞大X子资源站",
       "api": "https://apidanaizi.com/api.php/provide/vod/",
       "detail": "https://apidanaizi.com"
     },
     "www.jingpinx.com": {
-      "name": "🔞精品X資源站",
+      "name": "🔞精品X资源站",
       "api": "https://www.jingpinx.com/api.php/provide/vod",
       "detail": "https://www.jingpinx.com"
     },
     "shayuapi.com": {
-      "name": "🔞鯊魚資源站",
+      "name": "🔞鲨鱼资源站",
       "api": "https://shayuapi.com/api.php/provide/vod/",
       "detail": "https://shayuapi.com"
     },
     "heiliaozyapi.com": {
-      "name": "🔞黑料資源站",
+      "name": "🔞黑料资源站",
       "api": "https://heiliaozyapi.com/api.php/provide/vod",
       "detail": "https://heiliaozyapi.com"
     },
     "155api.com": {
-      "name": "🔞155資源站",
+      "name": "🔞155资源站",
       "api": "https://155api.com/api.php/provide/vod",
       "detail": "https://155api.com"
     },
     "slapibf.com": {
-      "name": "🔞森林資源站",
+      "name": "🔞森林资源站",
       "api": "https://slapibf.com/api.php/provide/vod/",
       "detail": "https://slapibf.com"
     },
     "lbapi9.com": {
-      "name": "🔞樂播資源站",
+      "name": "🔞乐播资源站",
       "api": "https://lbapi9.com/api.php/provide/vod/",
       "detail": "https://lbapi9.com"
     },
     "aosikazy.com": {
-      "name": "🔞奧斯卡資源站",
+      "name": "🔞奥斯卡资源站",
       "api": "https://aosikazy.com/api.php/provide/vod/",
       "detail": "https://aosikazy.com"
     },
     "thzy1.me": {
-      "name": "🔞桃花資源站",
+      "name": "🔞桃花资源站",
       "api": "https://thzy1.me/api.php/provide/vod/",
       "detail": "https://thzy1.me"
     },
     "apiyutu.com": {
-      "name": "🔞玉兔資源站",
+      "name": "🔞玉兔资源站",
       "api": "https://apiyutu.com/api.php/provide/vod/",
       "detail": "https://apiyutu.com"
     },
     "apilsbzy1.com": {
-      "name": "🔞老色X資源站",
+      "name": "🔞老色X资源站",
       "api": "https://apilsbzy1.com/api.php/provide/vod/",
       "detail": "https://apilsbzy1.com"
     },
     "91md.me": {
-      "name": "🔞麻豆資源站",
+      "name": "🔞麻豆资源站",
       "api": "https://91md.me/api.php/provide/vod/",
       "detail": "https://91md.me"
     },
     "api.xiaojizy.live": {
-      "name": "🔞小雞資源站",
+      "name": "🔞小鸡资源站",
       "api": "https://api.xiaojizy.live/provide/vod/",
       "detail": "https://api.xiaojizy.live"
     },
     "fhapi9.com": {
-      "name": "🔞番號資源站",
+      "name": "🔞番号资源站",
       "api": "http://fhapi9.com/api.php/provide/vod/",
       "detail": "http://fhapi9.com"
     },
     "api.ddapi.cc": {
-      "name": "🔞滴滴資源站",
+      "name": "🔞滴滴资源站",
       "api": "https://api.ddapi.cc/api.php/provide/vod/",
       "detail": "https://api.ddapi.cc"
     },
     "www.kxgav.com": {
-      "name": "🔞白嫖資源站",
+      "name": "🔞白嫖资源站",
       "api": "https://www.kxgav.com/api/json.php",
       "detail": "https://www.kxgav.com"
     },
     "www.msnii.com": {
-      "name": "🔞美少女資源站",
+      "name": "🔞美少女资源站",
       "api": "https://www.msnii.com/api/json.php",
       "detail": "https://www.msnii.com"
     },
     "api.douapi.cc": {
-      "name": "🔞豆豆資源站",
+      "name": "🔞豆豆资源站",
       "api": "https://api.douapi.cc/api.php/provide/vod",
       "detail": "https://api.douapi.cc"
     },
     "www.pgxdy.com": {
-      "name": "🔞黃av資源站",
+      "name": "🔞黄av资源站",
       "api": "https://www.pgxdy.com/api/json.php",
       "detail": "https://www.pgxdy.com"
     },
     "www.xrbsp.com": {
-      "name": "🔞X水機資源站",
+      "name": "🔞X水机资源站",
       "api": "https://www.xrbsp.com/api/json.php",
       "detail": "https://www.xrbsp.com"
     },
     "www.gdlsp.com": {
-      "name": "🔞香X兒資源站",
+      "name": "🔞香X儿资源站",
       "api": "https://www.gdlsp.com/api/json.php",
       "detail": "https://www.gdlsp.com"
     },
     "hsckzy.xyz": {
-      "name": "🔞黃色倉庫",
+      "name": "🔞黄色仓库",
       "api": "https://hsckzy.xyz/api.php/provide/vod",
       "detail": "https://hsckzy.xyz"
     },
     "slapibf.com_2": {
-      "name": "🔞森林資源",
+      "name": "🔞森林资源",
       "api": "https://beiyong.slapibf.com/api.php/provide/vod",
       "detail": "https://slapibf.com"
     },
     "ckzy.me": {
-      "_comment": "無搜索結果",
-      "name": "🔞 CK-資源",
+      "_comment": "无搜索结果",
+      "name": "🔞 CK-资源",
       "api": "https://ckzy.me/api.php/provide/vod",
       "detail": "https://ckzy.me"
     },
     "xingba111.com": {
       "_comment": "403 Forbidden",
-      "name": "🔞杏吧資源",
+      "name": "🔞杏吧资源",
       "api": "https://xingba222.com/api.php/provide/vod",
       "detail": "https://xingba111.com"
     },
     "semaozy1.com": {
-      "_comment": "無法搜索",
-      "name": "🔞色貓資源",
+      "_comment": "无法搜索",
+      "name": "🔞色猫资源",
       "api": "https://caiji.semaozy.net/inc/apijson_vod.php/provide/vod",
       "detail": "https://semaozy1.com"
-    },
-    "bhziyuan.com": {
-      "name": "🔞百花資源站",
-      "api": "https://bhziyuan.com/api.php/provide/vod",
-      "detail": "https://bhziyuan.com"
-    },
-    "hsckzy888.com": {
-      "name": "🔞黃色倉庫資源",
-      "api": "https://hsckzy888.com/api.php/provide/vod",
-      "detail": "https://hsckzy888.com"
-    },
-    "api.vnzyz.com": {
-      "name": "🔞越南資源站",
-      "api": "https://api.vnzyz.com/api.php/provide/vod/",
-      "detail": "https://api.vnzyz.com"
-    },
-    "json.xingba222.com": {
-      "name": "🔞杏吧資源站",
-      "api": "https://json.xingba222.com/api.php/provide/vod",
-      "detail": "https://json.xingba222.com"
-    },
-    "fqzy.me": {
-      "name": "🔞番茄資源站",
-      "api": "https://fqzy.me/api.php/provide/vod/",
-      "detail": "https://fqzy.me"
     }
   }
 }
