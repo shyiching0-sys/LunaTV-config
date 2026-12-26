@@ -342,7 +342,7 @@ console.log(`Request from: ${request.headers.get('cf-connecting-ip')}`)
   
 # API 健康报告（每日自动检测API状态）
 
-## API 状态（最近更新：2026-12-26 18:55 CST）
+## API 状态（最近更新：2026-12-27 04:34 CST）
 
 - 总 API 数量：112
 - 成功 API 数量：89
@@ -350,8 +350,8 @@ console.log(`Request from: ${request.headers.get('cf-connecting-ip')}`)
 - 平均可用率：79.5%
 - 完美可用率（100%）：83 个
 - 高可用率（80%-99%）：5 个
-- 中等可用率（50%-79%）：1 个
-- 低可用率（<50%）：23 个
+- 中等可用率（50%-79%）：2 个
+- 低可用率（<50%）：22 个
 
 <div style="font-size: 11px;">
 
@@ -364,7 +364,7 @@ console.log(`Request from: ${request.headers.get('cf-connecting-ip')}`)
 | ✅ | 🎬U酷影視 | [Link](https://www.ukuzy.com) | [Link](https://api.ukuapi88.com/api.php/provide/vod) | ✅ | 30 | 0 | 100.0% | ✅✅✅✅✅✅✅ |
 | ✅ | 🎬優質資源 | [Link](https://1080zyk4.com) | [Link](https://api.yzzy-api.com/inc/apijson.php) | ✅ | 30 | 0 | 100.0% | ✅✅✅✅✅✅✅ |
 | ✅ | 🎬光速資源 | [Link](https://api.guangsuapi.com) | [Link](https://api.guangsuapi.com/api.php/provide/vod) | ✅ | 30 | 0 | 100.0% | ✅✅✅✅✅✅✅ |
-| ✅ | 🎬最大資源 | [Link](https://zuida.xyz) | [Link](https://api.zuidapi.com/api.php/provide/vod) | 不匹配 | 30 | 0 | 100.0% | ✅✅✅✅✅✅✅ |
+| ✅ | 🎬最大資源 | [Link](https://zuida.xyz) | [Link](https://api.zuidapi.com/api.php/provide/vod) | ✅ | 30 | 0 | 100.0% | ✅✅✅✅✅✅✅ |
 | ✅ | 🎬如意資源 | [Link](https://www.ryzyw.com) | [Link](https://cj.rycjapi.com/api.php/provide/vod) | ✅ | 30 | 0 | 100.0% | ✅✅✅✅✅✅✅ |
 | ✅ | 🎬新浪資源 | [Link](https://xinlangapi.com) | [Link](https://api.xinlangapi.com/xinlangapi.php/provide/vod) | ✅ | 30 | 0 | 100.0% | ✅✅✅✅✅✅✅ |
 | ✅ | 🎬旺旺短劇 | [Link](https://wwzy.tv) | [Link](https://wwzy.tv/api.php/provide/vod) | ❌ | 30 | 0 | 100.0% | ✅✅✅✅✅✅✅ |
@@ -393,83 +393,83 @@ console.log(`Request from: ${request.headers.get('cf-connecting-ip')}`)
 | ✅ | 🔞 CK-資源 | [Link](https://ckzy.me) | [Link](https://ckzy.me/api.php/provide/vod) | ✅ | 30 | 0 | 100.0% | ✅✅✅✅✅✅✅ |
 | ✅ | 🔞155資源站 | [Link](https://155api.com) | [Link](https://155api.com/api.php/provide/vod) | ✅ | 30 | 0 | 100.0% | ✅✅✅✅✅✅✅ |
 | ✅ | 🔞JKUN資源站 | [Link](https://jkunzyapi.com) | [Link](https://jkunzyapi.com/api.php/provide/vod) | ✅ | 30 | 0 | 100.0% | ✅✅✅✅✅✅✅ |
-| ✅ | 🔞X水機資源站 | [Link](https://www.xrbsp.com) | [Link](https://www.xrbsp.com/api/json.php) | ✅ | 1 | 0 | 100.0% | ------✅ |
-| ✅ | 🔞大X子資源站 | [Link](https://apidanaizi.com) | [Link](https://apidanaizi.com/api.php/provide/vod/) | ✅ | 1 | 0 | 100.0% | ------✅ |
+| ✅ | 🔞X水機資源站 | [Link](https://www.xrbsp.com) | [Link](https://www.xrbsp.com/api/json.php) | ✅ | 2 | 0 | 100.0% | -----✅✅ |
+| ✅ | 🔞大X子資源站 | [Link](https://apidanaizi.com) | [Link](https://apidanaizi.com/api.php/provide/vod/) | ✅ | 2 | 0 | 100.0% | -----✅✅ |
 | ✅ | 🔞大地資源 | [Link](https://dadizy11.com) | [Link](https://dadiapi.com/feifei) | ❌ | 30 | 0 | 100.0% | ✅✅✅✅✅✅✅ |
-| ✅ | 🔞奧斯卡資源站 | [Link](https://aosikazy.com) | [Link](https://aosikazy.com/api.php/provide/vod/) | ❌ | 1 | 0 | 100.0% | ------✅ |
-| ✅ | 🔞奶香香資源站 | [Link](https://naixxzy.com) | [Link](https://naixxzy.com/api.php/provide/vod/) | ❌ | 1 | 0 | 100.0% | ------✅ |
-| ✅ | 🔞小雞資源站 | [Link](https://api.xiaojizy.live) | [Link](https://api.xiaojizy.live/provide/vod/) | ✅ | 1 | 0 | 100.0% | ------✅ |
+| ✅ | 🔞奧斯卡資源站 | [Link](https://aosikazy.com) | [Link](https://aosikazy.com/api.php/provide/vod/) | ❌ | 2 | 0 | 100.0% | -----✅✅ |
+| ✅ | 🔞奶香香資源站 | [Link](https://naixxzy.com) | [Link](https://naixxzy.com/api.php/provide/vod/) | ❌ | 2 | 0 | 100.0% | -----✅✅ |
+| ✅ | 🔞小雞資源站 | [Link](https://api.xiaojizy.live) | [Link](https://api.xiaojizy.live/provide/vod/) | 无结果 | 2 | 0 | 100.0% | -----✅✅ |
 | ✅ | 🔞杏吧資源 | [Link](https://xingba111.com) | [Link](https://xingba222.com/api.php/provide/vod) | ✅ | 30 | 0 | 100.0% | ✅✅✅✅✅✅✅ |
-| ✅ | 🔞桃花資源站 | [Link](https://thzy1.me) | [Link](https://thzy1.me/api.php/provide/vod/) | ✅ | 1 | 0 | 100.0% | ------✅ |
+| ✅ | 🔞桃花資源站 | [Link](https://thzy1.me) | [Link](https://thzy1.me/api.php/provide/vod/) | ✅ | 2 | 0 | 100.0% | -----✅✅ |
 | ✅ | 🔞森林資源 | [Link](https://slapibf.com) | [Link](https://beiyong.slapibf.com/api.php/provide/vod) | ✅ | 30 | 0 | 100.0% | ✅✅✅✅✅✅✅ |
-| ✅ | 🔞森林資源站 | [Link](https://slapibf.com) | [Link](https://slapibf.com/api.php/provide/vod/) | ✅ | 1 | 0 | 100.0% | ------✅ |
-| ✅ | 🔞樂播資源站 | [Link](https://lbapi9.com) | [Link](https://lbapi9.com/api.php/provide/vod/) | ✅ | 1 | 0 | 100.0% | ------✅ |
-| ✅ | 🔞滴滴資源站 | [Link](https://api.ddapi.cc) | [Link](https://api.ddapi.cc/api.php/provide/vod/) | ✅ | 1 | 0 | 100.0% | ------✅ |
-| ✅ | 🔞玉兔資源站 | [Link](https://apiyutu.com) | [Link](https://apiyutu.com/api.php/provide/vod/) | ✅ | 1 | 0 | 100.0% | ------✅ |
-| ✅ | 🔞番號資源站 | [Link](http://fhapi9.com) | [Link](http://fhapi9.com/api.php/provide/vod/) | ✅ | 1 | 0 | 100.0% | ------✅ |
+| ✅ | 🔞森林資源站 | [Link](https://slapibf.com) | [Link](https://slapibf.com/api.php/provide/vod/) | ✅ | 2 | 0 | 100.0% | -----✅✅ |
+| ✅ | 🔞樂播資源站 | [Link](https://lbapi9.com) | [Link](https://lbapi9.com/api.php/provide/vod/) | ✅ | 2 | 0 | 100.0% | -----✅✅ |
+| ✅ | 🔞滴滴資源站 | [Link](https://api.ddapi.cc) | [Link](https://api.ddapi.cc/api.php/provide/vod/) | ✅ | 2 | 0 | 100.0% | -----✅✅ |
+| ✅ | 🔞玉兔資源站 | [Link](https://apiyutu.com) | [Link](https://apiyutu.com/api.php/provide/vod/) | ✅ | 2 | 0 | 100.0% | -----✅✅ |
+| ✅ | 🔞番號資源站 | [Link](http://fhapi9.com) | [Link](http://fhapi9.com/api.php/provide/vod/) | ✅ | 2 | 0 | 100.0% | -----✅✅ |
 | ✅ | 🔞精品X資源站 | [Link](https://www.jingpinx.com) | [Link](https://www.jingpinx.com/api.php/provide/vod) | ✅ | 30 | 0 | 100.0% | ✅✅✅✅✅✅✅ |
-| ✅ | 🔞老色X資源站 | [Link](https://apilsbzy1.com) | [Link](https://apilsbzy1.com/api.php/provide/vod/) | ✅ | 1 | 0 | 100.0% | ------✅ |
+| ✅ | 🔞老色X資源站 | [Link](https://apilsbzy1.com) | [Link](https://apilsbzy1.com/api.php/provide/vod/) | ✅ | 2 | 0 | 100.0% | -----✅✅ |
 | ✅ | 🔞色貓資源 | [Link](https://semaozy1.com) | [Link](https://caiji.semaozy.net/inc/apijson_vod.php/provide/vod) | 无结果 | 30 | 0 | 100.0% | ✅✅✅✅✅✅✅ |
 | ✅ | 🔞豆豆資源站 | [Link](https://api.douapi.cc) | [Link](https://api.douapi.cc/api.php/provide/vod) | ✅ | 30 | 0 | 100.0% | ✅✅✅✅✅✅✅ |
-| ✅ | 🔞辣椒資源站 | [Link](https://apilj.com) | [Link](https://apilj.com/api.php/provide/vod/) | ✅ | 1 | 0 | 100.0% | ------✅ |
-| ✅ | 🔞香X兒資源站 | [Link](https://www.gdlsp.com) | [Link](https://www.gdlsp.com/api/json.php) | ✅ | 1 | 0 | 100.0% | ------✅ |
-| ✅ | 🔞香蕉資源站 | [Link](https://www.xiangjiaozyw.com) | [Link](https://www.xiangjiaozyw.com/api.php/provide/vod/) | ❌ | 1 | 0 | 100.0% | ------✅ |
-| ✅ | 🔞鯊魚資源站 | [Link](https://shayuapi.com) | [Link](https://shayuapi.com/api.php/provide/vod/) | ✅ | 1 | 0 | 100.0% | ------✅ |
-| ✅ | 🔞麻豆資源站 | [Link](https://91md.me) | [Link](https://91md.me/api.php/provide/vod/) | ✅ | 1 | 0 | 100.0% | ------✅ |
+| ✅ | 🔞辣椒資源站 | [Link](https://apilj.com) | [Link](https://apilj.com/api.php/provide/vod/) | ✅ | 2 | 0 | 100.0% | -----✅✅ |
+| ✅ | 🔞香X兒資源站 | [Link](https://www.gdlsp.com) | [Link](https://www.gdlsp.com/api/json.php) | ✅ | 2 | 0 | 100.0% | -----✅✅ |
+| ✅ | 🔞香蕉資源站 | [Link](https://www.xiangjiaozyw.com) | [Link](https://www.xiangjiaozyw.com/api.php/provide/vod/) | ❌ | 2 | 0 | 100.0% | -----✅✅ |
+| ✅ | 🔞鯊魚資源站 | [Link](https://shayuapi.com) | [Link](https://shayuapi.com/api.php/provide/vod/) | ✅ | 2 | 0 | 100.0% | -----✅✅ |
+| ✅ | 🔞麻豆資源站 | [Link](https://91md.me) | [Link](https://91md.me/api.php/provide/vod/) | ✅ | 2 | 0 | 100.0% | -----✅✅ |
 | ✅ | 🔞黃色倉庫 | [Link](https://hsckzy.xyz) | [Link](https://hsckzy.xyz/api.php/provide/vod) | ✅ | 30 | 0 | 100.0% | ✅✅✅✅✅✅✅ |
-| ✅ | 🔞黑料資源站 | [Link](https://heiliaozyapi.com) | [Link](https://heiliaozyapi.com/api.php/provide/vod) | ✅ | 1 | 0 | 100.0% | ------✅ |
-| ✅ | 360資源站 | [Link](https://360zy.com) | [Link](https://360zy.com/api.php/provide/vod/) | ✅ | 1 | 0 | 100.0% | ------✅ |
-| ✅ | TV-天涯資源 | - | [Link](https://tyyszy.com/api.php/provide/vod/) | ❌ | 1 | 0 | 100.0% | ------✅ |
-| ✅ | TV-無盡資源cc | - | [Link](https://api.wujinapi.cc/api.php/provide/vod) | 不匹配 | 1 | 0 | 100.0% | ------✅ |
-| ✅ | TV-無盡資源net | - | [Link](https://api.wujinapi.net/api.php/provide/vod) | 不匹配 | 1 | 0 | 100.0% | ------✅ |
-| ✅ | TV-牛牛點播 | - | [Link](https://api.niuniuzy.me/api.php/provide/vod/) | ❌ | 1 | 0 | 100.0% | ------✅ |
-| ✅ | TV-紅牛資源3 | - | [Link](https://www.hongniuzy3.com/api.php/provide/vod) | ✅ | 1 | 0 | 100.0% | ------✅ |
-| ✅ | TV-閃電資源 | - | [Link](https://sdzyapi.com/api.php/provide/vod) | ❌ | 1 | 0 | 100.0% | ------✅ |
-| ✅ | TV-非凡影視 | - | [Link](https://ffzy5.tv/api.php/provide/vod/) | ✅ | 1 | 0 | 100.0% | ------✅ |
-| ✅ | 大地資源站 | [Link](https://dadiapi.com) | [Link](https://dadiapi.com/api.php) | ❌ | 1 | 0 | 100.0% | ------✅ |
-| ✅ | 天涯影視資源站 | [Link](https://tyyszyapi.com) | [Link](https://tyyszyapi.com/api.php/provide/vod/) | ❌ | 1 | 0 | 100.0% | ------✅ |
-| ✅ | 新極品資源站 | [Link](https://jipinvip1.com) | [Link](https://jipinvip1.com/api.php/provide/vod/) | ✅ | 1 | 0 | 100.0% | ------✅ |
-| ✅ | 杏吧資源站 | [Link](https://json.xingba222.com) | [Link](https://json.xingba222.com/api.php/provide/vod) | ✅ | 1 | 0 | 100.0% | ------✅ |
-| ✅ | 番茄資源站 | [Link](https://fqzy.me) | [Link](https://fqzy.me/api.php/provide/vod/) | ✅ | 1 | 0 | 100.0% | ------✅ |
-| ✅ | 百花資源站 | [Link](https://bhziyuan.com) | [Link](https://bhziyuan.com/api.php/provide/vod) | ✅ | 1 | 0 | 100.0% | ------✅ |
-| ✅ | 索尼采集站 | [Link](https://suonizy.net) | [Link](https://suonizy.net/api.php/provide/vod/) | ❌ | 1 | 0 | 100.0% | ------✅ |
-| ✅ | 色貓資源站 | [Link](https://caiji.semaozy.net) | [Link](https://caiji.semaozy.net/inc/api.php) | ❌ | 1 | 0 | 100.0% | ------✅ |
-| ✅ | 茅台資源站 | [Link](https://mtzy5.com) | [Link](https://mtzy5.com/api.php/provide/vod/) | 无结果 | 1 | 0 | 100.0% | ------✅ |
-| ✅ | 虎牙資源站 | [Link](https://huyazy.net) | [Link](https://huyazy.net/api.php/provide/vod/) | ✅ | 1 | 0 | 100.0% | ------✅ |
-| ✅ | 豪華資源站 | [Link](https://haohuazy.com) | [Link](https://haohuazy.com/api.php/provide/vod/) | ✅ | 1 | 0 | 100.0% | ------✅ |
-| ✅ | 越南資源站 | [Link](https://api.vnzyz.com) | [Link](https://api.vnzyz.com/api.php/provide/vod/) | 无结果 | 1 | 0 | 100.0% | ------✅ |
-| ✅ | 速播資源站 | [Link](https://subocj.com) | [Link](https://subocj.com/api.php/provide/vod/) | ✅ | 1 | 0 | 100.0% | ------✅ |
-| ✅ | 金鷹資源站 | [Link](https://jyzyapi.com) | [Link](https://jyzyapi.com/provide/vod/) | ✅ | 1 | 0 | 100.0% | ------✅ |
-| ✅ | 黃色倉庫資源 | [Link](https://hsckzy888.com) | [Link](https://hsckzy888.com/api.php/provide/vod) | ✅ | 1 | 0 | 100.0% | ------✅ |
-| ✅ | 🎬最大點播 | [Link](https://zuidazy.co) | [Link](https://zuidazy.me/api.php/provide/vod) | 不匹配 | 28 | 2 | 93.3% | ✅✅✅✅✅✅✅ |
+| ✅ | 🔞黑料資源站 | [Link](https://heiliaozyapi.com) | [Link](https://heiliaozyapi.com/api.php/provide/vod) | ✅ | 2 | 0 | 100.0% | -----✅✅ |
+| ✅ | 360資源站 | [Link](https://360zy.com) | [Link](https://360zy.com/api.php/provide/vod/) | ✅ | 2 | 0 | 100.0% | -----✅✅ |
+| ✅ | TV-天涯資源 | - | [Link](https://tyyszy.com/api.php/provide/vod/) | ❌ | 2 | 0 | 100.0% | -----✅✅ |
+| ✅ | TV-無盡資源cc | - | [Link](https://api.wujinapi.cc/api.php/provide/vod) | 不匹配 | 2 | 0 | 100.0% | -----✅✅ |
+| ✅ | TV-無盡資源net | - | [Link](https://api.wujinapi.net/api.php/provide/vod) | 不匹配 | 2 | 0 | 100.0% | -----✅✅ |
+| ✅ | TV-牛牛點播 | - | [Link](https://api.niuniuzy.me/api.php/provide/vod/) | ❌ | 2 | 0 | 100.0% | -----✅✅ |
+| ✅ | TV-紅牛資源3 | - | [Link](https://www.hongniuzy3.com/api.php/provide/vod) | ✅ | 2 | 0 | 100.0% | -----✅✅ |
+| ✅ | TV-閃電資源 | - | [Link](https://sdzyapi.com/api.php/provide/vod) | ❌ | 2 | 0 | 100.0% | -----✅✅ |
+| ✅ | TV-非凡影視 | - | [Link](https://ffzy5.tv/api.php/provide/vod/) | ✅ | 2 | 0 | 100.0% | -----✅✅ |
+| ✅ | 大地資源站 | [Link](https://dadiapi.com) | [Link](https://dadiapi.com/api.php) | ❌ | 2 | 0 | 100.0% | -----✅✅ |
+| ✅ | 天涯影視資源站 | [Link](https://tyyszyapi.com) | [Link](https://tyyszyapi.com/api.php/provide/vod/) | ❌ | 2 | 0 | 100.0% | -----✅✅ |
+| ✅ | 新極品資源站 | [Link](https://jipinvip1.com) | [Link](https://jipinvip1.com/api.php/provide/vod/) | ✅ | 2 | 0 | 100.0% | -----✅✅ |
+| ✅ | 杏吧資源站 | [Link](https://json.xingba222.com) | [Link](https://json.xingba222.com/api.php/provide/vod) | ✅ | 2 | 0 | 100.0% | -----✅✅ |
+| ✅ | 番茄資源站 | [Link](https://fqzy.me) | [Link](https://fqzy.me/api.php/provide/vod/) | ✅ | 2 | 0 | 100.0% | -----✅✅ |
+| ✅ | 百花資源站 | [Link](https://bhziyuan.com) | [Link](https://bhziyuan.com/api.php/provide/vod) | ✅ | 2 | 0 | 100.0% | -----✅✅ |
+| ✅ | 索尼采集站 | [Link](https://suonizy.net) | [Link](https://suonizy.net/api.php/provide/vod/) | ❌ | 2 | 0 | 100.0% | -----✅✅ |
+| ✅ | 色貓資源站 | [Link](https://caiji.semaozy.net) | [Link](https://caiji.semaozy.net/inc/api.php) | ❌ | 2 | 0 | 100.0% | -----✅✅ |
+| ✅ | 茅台資源站 | [Link](https://mtzy5.com) | [Link](https://mtzy5.com/api.php/provide/vod/) | 无结果 | 2 | 0 | 100.0% | -----✅✅ |
+| ✅ | 虎牙資源站 | [Link](https://huyazy.net) | [Link](https://huyazy.net/api.php/provide/vod/) | ✅ | 2 | 0 | 100.0% | -----✅✅ |
+| ✅ | 豪華資源站 | [Link](https://haohuazy.com) | [Link](https://haohuazy.com/api.php/provide/vod/) | ✅ | 2 | 0 | 100.0% | -----✅✅ |
+| ✅ | 越南資源站 | [Link](https://api.vnzyz.com) | [Link](https://api.vnzyz.com/api.php/provide/vod/) | 无结果 | 2 | 0 | 100.0% | -----✅✅ |
+| ✅ | 速播資源站 | [Link](https://subocj.com) | [Link](https://subocj.com/api.php/provide/vod/) | ✅ | 2 | 0 | 100.0% | -----✅✅ |
+| ✅ | 金鷹資源站 | [Link](https://jyzyapi.com) | [Link](https://jyzyapi.com/provide/vod/) | ✅ | 2 | 0 | 100.0% | -----✅✅ |
+| ✅ | 黃色倉庫資源 | [Link](https://hsckzy888.com) | [Link](https://hsckzy888.com/api.php/provide/vod) | ✅ | 2 | 0 | 100.0% | -----✅✅ |
+| ✅ | 🔞白嫖資源站 | [Link](https://www.kxgav.com) | [Link](https://www.kxgav.com/api/json.php) | ✅ | 29 | 1 | 96.7% | ✅✅✅✅✅✅✅ |
+| ✅ | 🔞美少女資源站 | [Link](https://www.msnii.com) | [Link](https://www.msnii.com/api/json.php) | ✅ | 29 | 1 | 96.7% | ✅✅✅✅✅✅✅ |
+| ✅ | 🔞黃av資源站 | [Link](https://www.pgxdy.com) | [Link](https://www.pgxdy.com/api/json.php) | ✅ | 29 | 1 | 96.7% | ✅✅✅✅✅✅✅ |
+| ✅ | 🎬最大點播 | [Link](https://zuidazy.co) | [Link](https://zuidazy.me/api.php/provide/vod) | ✅ | 28 | 2 | 93.3% | ✅✅✅✅✅✅✅ |
 | ✅ | 🎬快車資源 | [Link](https://kuaichezy.com) | [Link](https://caiji.kuaichezy.org/api.php/provide/vod) | ❌ | 28 | 2 | 93.3% | ✅✅✅✅✅✅✅ |
-| ✅ | 🔞白嫖資源站 | [Link](https://www.kxgav.com) | [Link](https://www.kxgav.com/api/json.php) | ✅ | 28 | 2 | 93.3% | ✅✅✅✅✅✅✅ |
-| ✅ | 🔞美少女資源站 | [Link](https://www.msnii.com) | [Link](https://www.msnii.com/api/json.php) | ✅ | 28 | 2 | 93.3% | ✅✅✅✅✅✅✅ |
-| ✅ | 🔞黃av資源站 | [Link](https://www.pgxdy.com) | [Link](https://www.pgxdy.com/api/json.php) | ✅ | 28 | 2 | 93.3% | ✅✅✅✅✅✅✅ |
-| 🚨 | 🎬貓眼資源 | [Link](https://www.maoyanzy.com) | [Link](https://api.maoyanapi.top/api.php/provide/vod) | ❌ | 21 | 9 | 70.0% | ❌❌❌❌❌❌❌ |
-| ✅ | 🔞細胞網資源站 | [Link](https://www.xxibaozyw.com) | [Link](https://www.xxibaozyw.com/api.php/provide/vod) | ❌ | 14 | 16 | 46.7% | ❌❌✅✅✅✅✅ |
-| 🚨 | 🔞搜av資源站 | [Link](https://api.souavzyw.net) | [Link](https://api.souavzyw.net/api.php/provide/vod) | ❌ | 5 | 25 | 16.7% | ❌❌❌❌❌❌❌ |
+| 🚨 | 🎬貓眼資源 | [Link](https://www.maoyanzy.com) | [Link](https://api.maoyanapi.top/api.php/provide/vod) | ❌ | 20 | 10 | 66.7% | ❌❌❌❌❌❌❌ |
+| ✅ | 🔞細胞網資源站 | [Link](https://www.xxibaozyw.com) | [Link](https://www.xxibaozyw.com/api.php/provide/vod) | ❌ | 15 | 15 | 50.0% | ❌✅✅✅✅✅✅ |
+| 🚨 | 🔞搜av資源站 | [Link](https://api.souavzyw.net) | [Link](https://api.souavzyw.net/api.php/provide/vod) | ❌ | 4 | 26 | 13.3% | ❌❌❌❌❌❌❌ |
 | 🚨 | 🎬百度雲zy | [Link](https://bdzy1.com) | [Link](https://pz.v88.qzz.io/?url=https://api.apibdzy.com/api.php/provide/vod) | ❌ | 0 | 30 | 0.0% | ❌❌❌❌❌❌❌ |
 | 🚨 | 🎬艾旦影視 | [Link](https://lovedan.net) | [Link](https://pz.v88.qzz.io/?url=https://lovedan.net/api.php/provide/vod) | ❌ | 0 | 30 | 0.0% | ❌❌❌❌❌❌❌ |
 | 🚨 | 🎬豆瓣資源 | [Link](https://dbzy.tv) | [Link](https://caiji.dbzy5.com/api.php/provide/vod) | ❌ | 0 | 30 | 0.0% | ❌❌❌❌❌❌❌ |
 | 🚨 | 🎬飄零資源 | [Link](https://p2100.net) | [Link](https://p2100.net/api.php/provide/vod) | ❌ | 0 | 30 | 0.0% | ❌❌❌❌❌❌❌ |
-| ❌ | ck資源站 | [Link](https://api.ckzy.com) | [Link](https://api.ckzy.com/api.php/provide/vod) | ❌ | 0 | 1 | 0.0% | ------❌ |
-| ❌ | ok資源站 | [Link](https://api.okzy.com) | [Link](https://api.okzy.com/api.php/provide/vod) | ❌ | 0 | 1 | 0.0% | ------❌ |
-| ❌ | TV-步步高資源 | - | [Link](https://api.yparse.com/api/json) | ❌ | 0 | 1 | 0.0% | ------❌ |
-| ❌ | TV-百度雲資源 | - | [Link](https://api.apibdzy.com/api.php/provide/vod/) | ❌ | 0 | 1 | 0.0% | ------❌ |
-| ❌ | u酷資源站 | [Link](https://api.ukuzy.com) | [Link](https://api.ukuzy.com/api.php/provide/vod) | ❌ | 0 | 1 | 0.0% | ------❌ |
-| ❌ | 優質資源站 | [Link](https://api.yzzy.com) | [Link](https://api.yzzy.com/api.php/provide/vod) | ❌ | 0 | 1 | 0.0% | ------❌ |
-| ❌ | 如意資源站 | [Link](https://api.ryzy.com) | [Link](https://api.ryzy.com/api.php/provide/vod) | ❌ | 0 | 1 | 0.0% | ------❌ |
-| ❌ | 快車資源站 | [Link](https://api.kczy.com) | [Link](https://api.kczy.com/api.php/provide/vod) | ❌ | 0 | 1 | 0.0% | ------❌ |
-| ❌ | 新浪資源站 | [Link](https://api.xlzy.com) | [Link](https://api.xlzy.com/api.php/provide/vod) | ❌ | 0 | 1 | 0.0% | ------❌ |
-| ❌ | 淘片資源站 | [Link](https://api.tpzy.com) | [Link](https://api.tpzy.com/api.php/provide/vod) | ❌ | 0 | 1 | 0.0% | ------❌ |
-| ❌ | 濕樂園資源站 | [Link](https://xxavs.com) | [Link](https://xxavs.com/api.php/provide/vod/) | ❌ | 0 | 1 | 0.0% | ------❌ |
-| ❌ | 艾旦資源站 | [Link](https://lovedan.net) | [Link](https://lovedan.net/api.php/provide/vod) | ❌ | 0 | 1 | 0.0% | ------❌ |
-| ❌ | 豆瓣資源站 | [Link](https://dbzy.tv) | [Link](https://dbzy.tv/api.php/provide/vod/) | ❌ | 0 | 1 | 0.0% | ------❌ |
-| ❌ | 量子資源站 | [Link](https://api.lzizy.com) | [Link](https://api.lzizy.com/api.php/provide/vod) | ❌ | 0 | 1 | 0.0% | ------❌ |
-| ❌ | 閃電資源 | [Link](https://api.sdzy.com) | [Link](https://api.sdzy.com/api.php/provide/vod) | ❌ | 0 | 1 | 0.0% | ------❌ |
-| ❌ | 雅集資源站 | [Link](https://api.yjzy.com) | [Link](https://api.yjzy.com/api.php/provide/vod) | ❌ | 0 | 1 | 0.0% | ------❌ |
-| ❌ | 電影天堂資源站 | [Link](https://api.dyttzy.com) | [Link](https://api.dyttzy.com/api.php/provide/vod) | ❌ | 0 | 1 | 0.0% | ------❌ |
+| ❌ | ck資源站 | [Link](https://api.ckzy.com) | [Link](https://api.ckzy.com/api.php/provide/vod) | ❌ | 0 | 2 | 0.0% | -----❌❌ |
+| ❌ | ok資源站 | [Link](https://api.okzy.com) | [Link](https://api.okzy.com/api.php/provide/vod) | ❌ | 0 | 2 | 0.0% | -----❌❌ |
+| ❌ | TV-步步高資源 | - | [Link](https://api.yparse.com/api/json) | ❌ | 0 | 2 | 0.0% | -----❌❌ |
+| ❌ | TV-百度雲資源 | - | [Link](https://api.apibdzy.com/api.php/provide/vod/) | ❌ | 0 | 2 | 0.0% | -----❌❌ |
+| ❌ | u酷資源站 | [Link](https://api.ukuzy.com) | [Link](https://api.ukuzy.com/api.php/provide/vod) | ❌ | 0 | 2 | 0.0% | -----❌❌ |
+| ❌ | 優質資源站 | [Link](https://api.yzzy.com) | [Link](https://api.yzzy.com/api.php/provide/vod) | ❌ | 0 | 2 | 0.0% | -----❌❌ |
+| ❌ | 如意資源站 | [Link](https://api.ryzy.com) | [Link](https://api.ryzy.com/api.php/provide/vod) | ❌ | 0 | 2 | 0.0% | -----❌❌ |
+| ❌ | 快車資源站 | [Link](https://api.kczy.com) | [Link](https://api.kczy.com/api.php/provide/vod) | ❌ | 0 | 2 | 0.0% | -----❌❌ |
+| ❌ | 新浪資源站 | [Link](https://api.xlzy.com) | [Link](https://api.xlzy.com/api.php/provide/vod) | ❌ | 0 | 2 | 0.0% | -----❌❌ |
+| ❌ | 淘片資源站 | [Link](https://api.tpzy.com) | [Link](https://api.tpzy.com/api.php/provide/vod) | ❌ | 0 | 2 | 0.0% | -----❌❌ |
+| ❌ | 濕樂園資源站 | [Link](https://xxavs.com) | [Link](https://xxavs.com/api.php/provide/vod/) | ❌ | 0 | 2 | 0.0% | -----❌❌ |
+| ❌ | 艾旦資源站 | [Link](https://lovedan.net) | [Link](https://lovedan.net/api.php/provide/vod) | ❌ | 0 | 2 | 0.0% | -----❌❌ |
+| ❌ | 豆瓣資源站 | [Link](https://dbzy.tv) | [Link](https://dbzy.tv/api.php/provide/vod/) | ❌ | 0 | 2 | 0.0% | -----❌❌ |
+| ❌ | 量子資源站 | [Link](https://api.lzizy.com) | [Link](https://api.lzizy.com/api.php/provide/vod) | ❌ | 0 | 2 | 0.0% | -----❌❌ |
+| ❌ | 閃電資源 | [Link](https://api.sdzy.com) | [Link](https://api.sdzy.com/api.php/provide/vod) | ❌ | 0 | 2 | 0.0% | -----❌❌ |
+| ❌ | 雅集資源站 | [Link](https://api.yjzy.com) | [Link](https://api.yjzy.com/api.php/provide/vod) | ❌ | 0 | 2 | 0.0% | -----❌❌ |
+| ❌ | 電影天堂資源站 | [Link](https://api.dyttzy.com) | [Link](https://api.dyttzy.com/api.php/provide/vod) | ❌ | 0 | 2 | 0.0% | -----❌❌ |
 <!-- API_TABLE_END -->
 
 ---
