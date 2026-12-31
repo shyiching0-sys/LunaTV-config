@@ -1,6 +1,18 @@
 {
   "cache_time": 7200,
   "api_site": {
+    "gimytv_custom": {
+      "name": "🎬Gimy劇迷(自架)",
+      "api": "https://cms.nas77.ccwu.cc/gimytv/api.php/provide/vod"
+    },
+    "gimytw_custom": {
+      "name": "🎬GimyTW(自架)",
+      "api": "https://cms.nas77.ccwu.cc/gimytw/api.php/provide/vod"
+    },
+    "kubb.tv_custom": {
+      "name": "🎬kubb.tv(自架)",
+      "api": "https://cms.nas77.ccwu.cc/kubbtv/api.php/provide/vod"
+    },
     "iqiyizyapi.com": {
       "name": "🎬-愛奇藝-",
       "api": "https://iqiyizyapi.com/api.php/provide/vod",
@@ -242,34 +254,14 @@
       "api": "https://mtzy5.com/api.php/provide/vod/",
       "detail": "https://mtzy5.com"
     },
-    "bhziyuan.com": {
-      "name": "百花資源站",
-      "api": "https://bhziyuan.com/api.php/provide/vod",
-      "detail": "https://bhziyuan.com"
-    },
-    "hsckzy888.com": {
-      "name": "黃色倉庫資源",
-      "api": "https://hsckzy888.com/api.php/provide/vod",
-      "detail": "https://hsckzy888.com"
-    },
-    "api.vnzyz.com": {
-      "name": "越南資源站",
-      "api": "https://api.vnzyz.com/api.php/provide/vod/",
-      "detail": "https://api.vnzyz.com"
-    },
-    "json.xingba222.com": {
-      "name": "杏吧資源站",
-      "api": "https://json.xingba222.com/api.php/provide/vod",
-      "detail": "https://json.xingba222.com"
-    },
-    "fqzy.me": {
-      "name": "番茄資源站",
-      "api": "https://fqzy.me/api.php/provide/vod/",
-      "detail": "https://fqzy.me"
-    },
     "jyzyapi2": {
       "name": "TV-金鷹資源",
       "api": "https://jyzyapi.com/api.php/provide/vod/"
+    },
+    "fqzy.me": {
+      "name": "🔞番茄資源站",
+      "api": "https://fqzy.me/api.php/provide/vod/",
+      "detail": "https://fqzy.me"
     },
     "naixxzy.com": {
       "name": "🔞奶香香資源站",
@@ -418,6 +410,21 @@
       "name": "🔞色貓資源",
       "api": "https://caiji.semaozy.net/inc/apijson_vod.php/provide/vod",
       "detail": "https://semaozy1.com"
+    },
+    "bhziyuan.com": {
+      "name": "🔞百花資源站",
+      "api": "https://bhziyuan.com/api.php/provide/vod",
+      "detail": "https://bhziyuan.com"
+    },
+    "hsckzy888.com": {
+      "name": "🔞黃色倉庫資源",
+      "api": "https://hsckzy888.com/api.php/provide/vod",
+      "detail": "https://hsckzy888.com"
+    },
+    "api.vnzyz.com": {
+      "name": "🔞越南資源站",
+      "api": "https://api.vnzyz.com/api.php/provide/vod/",
+      "detail": "https://api.vnzyz.com"
     }
   }
 }
