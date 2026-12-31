@@ -108,7 +108,7 @@
     },
     "lovedan.net": {
       "name": "🎬艾旦影視",
-      "api": "https://pz.v88.qzz.io/?url=https://lovedan.net/api.php/provide/vod",
+      "api": "https://lovedan.net/api.php/provide/vod",
       "detail": "https://lovedan.net"
     },
     "lzizy.net": {
